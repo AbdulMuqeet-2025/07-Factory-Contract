@@ -1,0 +1,10 @@
+# Secrets - never commit a real .env
+.env
+
+# Foundry build artefacts
+out/
+cache/
+broadcast/
+
+# Local / editor
+.DS_Store
